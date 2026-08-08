@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Poppins', sans-serif;
+  --color-bg-shell: #F8FAFA;
+  --color-bg-content: #F7F9FA;
+  --color-bg-card-header: #F4F9FF;
+  --color-sidebar-active: #2F2B70;
+  --color-primary-brand: #2D69EB;
+  --color-primary-hover: #0E3B9A;
+  --color-success-brand: #22C55E;
+  --color-text-heading: #0A0A0A;
+  --color-text-body: #828283;
+}
+
+@layer base {
+  :root {
+    --bg-shell: #F8FAFA;
+    --bg-content: #F7F9FA;
+    --bg-card-header: #F4F9FF;
+    --sidebar-active: #2F2B70;
+    --primary: #2D69EB;
+    --primary-hover: #0E3B9A;
+    --success: #22C55E;
+    --text-heading: #0A0A0A;
+    --text-body: #828283;
+  }
+
+  * {
+    border-color: #E2E8F0;
+  }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #F7F9FA;
+    color: #0A0A0A;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Custom scrollbar styling for high density tables */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}

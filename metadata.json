@@ -1,0 +1,6 @@
+{
+  "name": "SMIT Bootcamp Management System",
+  "description": "Saylani Mass IT Training (SMIT) Bootcamp Management System with Admin and Student portals, attendance tracking, team/project management, task board, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
